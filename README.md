@@ -26,7 +26,10 @@ I like building the parts of a system nobody sees: clean, efficient backends tha
   <img src="https://skillicons.dev/icons?i=java,python,js,mysql,postgres,supabase&theme=dark" alt="Languages and databases" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,kafka,docker,git,github,idea,vscode,postman&theme=dark" alt="Frameworks and tools" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,kafka,docker,git,github,idea,vscode,postman,chatgpt,claude&theme=dark" alt="Frameworks and tools" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/podman/podman-original.svg" height="48" alt="Podman" />
+  <img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" height="48" alt="REST APIs" />
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Microservices" />
 </p>
 
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat&logo=podman&logoColor=white)
