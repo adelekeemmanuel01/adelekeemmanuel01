@@ -27,7 +27,7 @@ I like building the parts of a system nobody sees: clean, efficient backends tha
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=spring,hibernate,kafka,docker,git,github,idea,vscode,postman,chatgpt,claude&theme=dark" alt="Frameworks and tools" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/podman/podman-original.svg" height="48" alt="Podman" />
+  <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/podman/podman-original.svg" height="48" alt="Podman" /> -->
   <img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" height="48" alt="REST APIs" />
   <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Microservices" />
 </p>
